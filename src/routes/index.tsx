@@ -79,7 +79,7 @@ function Hero() {
           </Reveal>
         </div>
 
-        <Reveal delay={200}>
+        <Reveal delay={200} className="hidden md:block">
           <div className="relative">
             <div className="animate-float overflow-hidden rounded-[2rem] border border-border shadow-lift">
               <img
@@ -127,7 +127,7 @@ function Index() {
 
       <section className="section-pad">
         <div className="container-yep grid items-center gap-14 lg:grid-cols-2">
-          <Reveal>
+          <Reveal className="hidden md:block">
             <div className="relative overflow-hidden rounded-[2rem] border border-border bg-surface p-10 shadow-soft">
               <div
                 aria-hidden
