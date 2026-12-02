@@ -12,7 +12,7 @@ export const navLinks = [
 
 export const socials = {
   telegram: "@yaeleducationalpathway",
-  tiktok: "@jaeltata",
+  tiktok: "@eyaelyep ",
   linkedin: "YEP Initiative",
   email: "yaeleducation07@gmail.com",
 };

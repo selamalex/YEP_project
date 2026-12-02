@@ -336,7 +336,7 @@ When asked about these plans, explain that they are part of YEP's long-term dire
 Email: ${socials.email || "yaeleducation07@gmail.com"}
 Telegram: ${socials.telegram || "@yaeleducationalpathway"}
 Telegram link: https://t.me/yaeleducationalpathway
-TikTok: ${socials.tiktok || "@jaeltata"}
+TikTok: ${socials.tiktok || "@eyaelyep "}
 LinkedIn: ${socials.linkedin || "YEP Initiative"}
 
 Website Contact Form: /contact
